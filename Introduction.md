@@ -6,7 +6,7 @@ The LOB displays data that describes all the outstanding bids and offers, i.e. t
 
 For example:
 
-![example LOB](https://raw.github.com/ab24v07/PyLOB/master/wikipics/lob_example.jpg)
+![example LOB|width=300px](https://raw.github.com/ab24v07/PyLOB/master/wikipics/lob_example.jpg)
 
 The figure above depicts a LOB with 4 orders: 2 asks and 2 bids. There are two traders hoping to buy 5 and 3 shares in company xyz for no more than $99 and $98 per share respectively. At the same time there are two traders hoping to sell 7 and 2 shares in company xyz for no less than $101 and $103 per share respectively. Traders would speak of XYZ being priced at "99-101".
 
