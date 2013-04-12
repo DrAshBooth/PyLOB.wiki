@@ -10,14 +10,14 @@ Contents...
 
 3.. Example Use:
 
-* [3.1 Instantiating, input and output]
+* [3.1 Instantiating, input and output](https://github.com/ab24v07/PyLOB/wiki/https://github.com/ab24v07/PyLOB/wiki/Instantiating,-input-and-output)
 
-* [3.2 Limit Orders]
+* [3.2 Limit Orders](https://github.com/ab24v07/PyLOB/wiki/Limit-Orders)
 
-* [3.3 Market Orders]
+* [3.3 Market Orders](https://github.com/ab24v07/PyLOB/wiki/Market-Orders)
 
-* [3.4 Modifying and Cancelling orders]
+* [3.4 Modifying and Cancelling orders](https://github.com/ab24v07/PyLOB/wiki/Modifying-and-Cancelling-orders)
 
-* [3.5 Querying the book]
+* [3.5 Querying the book](https://github.com/ab24v07/PyLOB/wiki/Querying-the-book)
 
-[4. Example Agent Based Model]
+[4. Example Agent Based Model](https://github.com/ab24v07/PyLOB/wiki/Example-ABM)
