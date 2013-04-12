@@ -8,7 +8,7 @@ Contents...
 
 [2. Implementation](https://github.com/ab24v07/PyLOB/wiki/Implementation)
 
-3. Example Use:
+.3. Example Use:
 
 * [3.1 Instantiating, input and output]
 
