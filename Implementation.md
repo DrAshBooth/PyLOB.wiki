@@ -13,10 +13,10 @@ In order to keep things fast, I chose to use a red-black binary tree of OrderLis
 
 This structure allows the key operations to operate with the following performance:
 
-Add              - O(log M) for the first order at a price, O(1) for all others
-Cancel           - O(1)
-Execute          - O(1)
-GetVolumeAtLimit - O(1)
-GetBestBid/Offer - O(1)
+* Add              - O(log M) for the first order at a price, O(1) for all others
+* Cancel           - O(1)
+* Execute          - O(1)
+* GetVolumeAtLimit - O(1)
+* GetBestBid/Offer - O(1)
 
 where M is the number of OrderLists (prices). 
