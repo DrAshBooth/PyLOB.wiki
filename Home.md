@@ -1,6 +1,6 @@
 Welcome to the PyLOB wiki.
 
-This is without doubt under construction at the moment.
+This is without doubt still under construction at the moment.
 
 Contents...
 
