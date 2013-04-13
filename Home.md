@@ -10,7 +10,7 @@ Contents...
 
 [3. Example Use:](https://github.com/ab24v07/PyLOB/wiki/Example-Use)
 
-* [3.1 Instantiating, input and output](https://github.com/ab24v07/PyLOB/wiki/Instantiating,-input-and-output)
+* [3.1 Instantiating and input(https://github.com/ab24v07/PyLOB/wiki/Instantiating-and-Input)
 
 * [3.2 Limit Orders](https://github.com/ab24v07/PyLOB/wiki/Limit-Orders)
 
