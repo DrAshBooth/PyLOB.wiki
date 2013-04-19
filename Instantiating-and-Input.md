@@ -9,7 +9,7 @@ lob = OrderBook()
 
 Notable functions and their use are shown below:
 ```python
-lob.processOrder(order_type, quote, verbose)
+lob.processOrder(quote, verbose)
 lob.cancelOrder(side, idNum)
 lob.modifyOrder(idNum, order_update)
 lob.getVolumeAtPrice(side, price)
@@ -41,13 +41,15 @@ yielding...
 Orders are send to the LOB in the form of dictionaries and using the `processOrder()` function. The required structures for the order dictionaries are shown below:
 ```python
 # For a limit order
-quote = {'side' : 'bid', 
+quote = {'type' : 'limit',
+         'side' : 'bid', 
          'qty' : 6, 
          'price' : 108.2, 
          'tid' : 001}
          
 # and for a market order:
-quote = {'side' : 'ask', 
+quote = {'type' : 'market',
+         'side' : 'ask', 
          'qty' : 6, 
          'tid' : 002}
 ```
