@@ -38,7 +38,7 @@ yielding...
     ------ Trades ------
     2     @     101.0   (9)
 
-Orders are send to the LOB in the form of dictionaries and using the `processOrder()` function. The required structures for the order dictionaries are shown below:
+Orders are sent to the LOB in the form of dictionaries and using the `processOrder()` function. The required structures for the order dictionaries are shown below:
 ```python
 # For a limit order
 quote = {'type' : 'limit',
