@@ -1,13 +1,12 @@
- ############ Cancelling Orders #############
-# Order can be cancelled simply by submitting an order idNum and a side
-print "cancelling bid for 5 @ 97.."
-lob.cancelOrder('bid', 8)
-print lob
-########### Modifying Orders #############
-# Orders can be modified by submitting a new order with an old idNum
-lob.modifyOrder(5, {'side' : 'bid',
-'qty' : 14,
-'price' : 99,
-'tid' : 100})
-print "book after modify..."
-print lob
+# Modifying and cancelling orders
+
+> **Superseded 2026-08-14.** This page was a fragment of Python 2 script with
+> no surrounding explanation. Both operations are now documented, with their
+> rules and their real output, in the Usage walkthrough:
+>
+> - **[Cancelling](Usage-walkthrough#cancelling)** — every way of naming an
+>   order that cannot be cancelled raises rather than silently doing nothing,
+>   and commission already charged is not refunded.
+> - **[Modifying, and the priority rule](Usage-walkthrough#modifying-and-the-priority-rule)**
+>   — a price change or a quantity increase costs time priority; a pure
+>   quantity decrease does not. A modify that crosses matches immediately.
